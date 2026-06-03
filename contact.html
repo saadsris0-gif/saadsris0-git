@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موسيقاتي | تواصل معنا</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #1a1a1a; color: #ffffff; margin: 0; padding: 0; text-align: center; }
+        header { background-color: #111111; padding: 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #ff3366; }
+        .logo img { height: 60px; }
+        nav a { color: #ffffff; text-decoration: none; margin: 0 15px; font-size: 18px; font-weight: bold; }
+        nav a:hover { color: #ff3366; }
+        .form-container { max-width: 500px; margin: 40px auto; background-color: #222222; padding: 30px; border-radius: 10px; border: 1px solid #444444; text-align: right; }
+        label { display: block; margin-top: 10px; font-weight: bold; }
+        input, textarea { width: 100%; padding: 10px; margin-top: 5px; border-radius: 5px; border: 1px solid #444444; background-color: #333333; color: white; box-sizing: border-box; }
+        .submit-btn { background-color: #ff3366; color: white; border: none; padding: 12px; width: 100%; border-radius: 5px; font-weight: bold; margin-top: 20px; cursor: pointer; }
+        .submit-btn:hover { background-color: #e02855; }
+        footer { background-color: #111111; padding: 20px; margin-top: 40px; font-size: 14px; color: #888888; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="images/logo.png" alt="شعار موسيقاتي">
+        </div>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="shop.html">المتجر</a>
+            <a href="gifts.html">الهدايا</a>
+            <a href="offers.html">العروض الخاصة</a>
+            <a href="contact.html">تواصل معنا</a>
+        </nav>
+    </header>
+
+    <h2>تواصل معنا</h2>
+    <p>هل لديك أي استفسار؟ أرسل لنا رسالة وسنرد عليك بأقرب وقت.</p>
+
+    <div class="form-container">
+        <form action="#" method="post">
+            <label for="name">الاسم الكامل:</label>
+            <input type="text" id="name" name="name" placeholder="أدخل اسمك هنا" required>
+
+            <label for="email">البريد الإلكتروني:</label>
+            <input type="email" id="email" name="email" placeholder="example@domain.com" required>
+
+            <label for="message">رسالتك:</label>
+            <textarea id="message" name="message" rows="5" placeholder="اكتب استفسارك هنا..." required></textarea>
+
+            <button type="submit" class="submit-btn">إرسال الرسالة</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>جميع الحقوق محفوظة © متجر موسيقاتي الأردن 2026</p>
+    </footer>
+
+</body>
+</html>
